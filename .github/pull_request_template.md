@@ -1,0 +1,2 @@
+- [ ] Confirm **Verify export manifest** passes, or run `bash .github/scripts/verify-export.sh` after staging the intended files.
+- [ ] For an updated site export, review the source change and confirm each added file belongs on the public site.
